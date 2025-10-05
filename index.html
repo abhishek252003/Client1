@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The_Art_Gallery by Nitya Gupta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#3b82f6',
+                        accent: '#60a5fa',
+                        dark: '#1e293b',
+                        light: '#f8fafc'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-light font-sans">
+    <!-- Background with blur effect -->
+    <div class="fixed inset-0 z-[-1]">
+        <div class="absolute inset-0 bg-[url('images/IMG-20251005-WA0080.jpg')] bg-cover bg-center opacity-20 blur-lg"></div>
+        <div class="absolute inset-0 bg-gradient-to-br from-dark to-primary opacity-85"></div>
+    </div>
+    
+    <!-- Header -->
+    <header class="bg-dark bg-opacity-90 text-light py-4 px-4 sm:px-6 backdrop-blur-md">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center mb-4 md:mb-0">
+                <i class="fas fa-pencil-alt text-accent text-2xl mr-3"></i>
+                <div>
+                    <h1 class="text-2xl font-bold">The_Art_Gallery</h1>
+                    <p class="text-accent text-sm">by Nitya Gupta</p>
+                </div>
+            </div>
+            <nav class="flex space-x-1 sm:space-x-4">
+                <a href="#portfolio" class="nav-link relative px-4 py-2 text-light hover:text-accent transition duration-300 group">
+                    <span class="relative z-10">Work</span>
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#about" class="nav-link relative px-4 py-2 text-light hover:text-accent transition duration-300 group">
+                    <span class="relative z-10">About</span>
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#contact" class="nav-link relative px-4 py-2 text-light hover:text-accent transition duration-300 group">
+                    <span class="relative z-10">Contact</span>
+                    <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="px-4 sm:px-6" id="hero">
+        <div class="container mx-auto py-16">
+            <div class="hero-content-wrapper">
+                <div class="flex flex-col items-center text-center">
+                    <div class="mb-8 flex justify-center">
+                        <div class="rounded-full w-40 h-40 overflow-hidden border-4 border-accent shadow-xl">
+                            <img src="images/image.png" alt="Nitya Gupta" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 mx-auto">
+                        <h1 class="text-4xl md:text-6xl font-bold mb-4 text-light">The_Art_Gallery</h1>
+                        <p class="text-2xl mb-4 text-accent">by Nitya Gupta</p>
+                        <p class="text-xl mb-8 max-w-2xl text-light">Expressive Sketch Artist & Illustrator</p>
+                        <a href="#portfolio" class="inline-block bg-gradient-to-r from-accent to-secondary hover:from-secondary hover:to-accent text-dark font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-lg">
+                            View My Artwork
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-16 px-4 sm:px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark">Featured Sketches</h2>
+            
+            <!-- First Carousel Container -->
+            <div class="relative max-w-4xl mx-auto mb-12">
+                <h3 class="text-2xl font-bold mb-4 text-dark text-center">Portrait Collection</h3>
+                <div class="overflow-hidden rounded-xl shadow-xl">
+                    <div id="artworkCarousel1" class="flex transition-transform duration-500 ease-in-out">
+                        <!-- Carousel Item 1 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0070.jpg" alt="Portrait Sketch" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Divine Portrait Study</h3>
+                                    <p class="text-lg">Charcoal on paper • 2023</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0070.jpg" data-title="Divine Portrait Study" data-description="Detailed charcoal portrait capturing the divine feminine essence" data-medium="Charcoal on Paper" data-year="2023">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Carousel Item 2 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0071.jpg" alt="Mountain Landscape" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Transcendent Landscape</h3>
+                                    <p class="text-lg">Graphite on paper • 2023</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0071.jpg" data-title="Transcendent Landscape" data-description="Graphite landscape depicting transcendent realms" data-medium="Graphite on Paper" data-year="2023">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Carousel Item 3 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0072.jpg" alt="Wildlife Sketch" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Sacred Wildlife Sketch</h3>
+                                    <p class="text-lg">Ink illustration • 2022</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0072.jpg" data-title="Sacred Wildlife Sketch" data-description="Ink illustration of sacred wildlife in natural habitat" data-medium="Ink" data-year="2022">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Carousel Item 4 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0073.jpg" alt="Urban Scene" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Sacred Urban Scene</h3>
+                                    <p class="text-lg">Pencil sketch • 2022</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0073.jpg" data-title="Sacred Urban Scene" data-description="Pencil sketch of sacred presence in urban architecture" data-medium="Pencil" data-year="2022">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Carousel Item 5 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0074.jpg" alt="Botanical Study" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Divine Flora Study</h3>
+                                    <p class="text-lg">Detailed pencil work • 2023</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0074.jpg" data-title="Divine Flora Study" data-description="Detailed pencil work of divine botanical specimens" data-medium="Pencil" data-year="2023">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Carousel Item 6 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0081.jpg" alt="Figure Drawing" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Sacred Figure Drawing</h3>
+                                    <p class="text-lg">Charcoal study • 2023</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0081.jpg" data-title="Sacred Figure Drawing" data-description="Charcoal study of sacred figures in spiritual motion" data-medium="Charcoal" data-year="2023">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Carousel Item 7 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0082.jpg" alt="Portrait Composition" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Ethereal Portrait Composition</h3>
+                                    <p class="text-lg">Graphite and charcoal • 2022</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0082.jpg" data-title="Ethereal Portrait Composition" data-description="Portrait composition representing ethereal beings using graphite and charcoal" data-medium="Graphite and Charcoal" data-year="2022">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Carousel Navigation -->
+                <button id="prevBtn1" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-dark bg-opacity-50 text-light p-3 rounded-full hover:bg-opacity-75 transition">
+                    <i class="fas fa-chevron-left text-xl"></i>
+                </button>
+                <button id="nextBtn1" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-dark bg-opacity-50 text-light p-3 rounded-full hover:bg-opacity-75 transition">
+                    <i class="fas fa-chevron-right text-xl"></i>
+                </button>
+                
+                <!-- Carousel Indicators -->
+                <div class="flex justify-center mt-6 space-x-2">
+                    <button class="indicator1 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                    <button class="indicator1 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                    <button class="indicator1 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                    <button class="indicator1 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                    <button class="indicator1 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                    <button class="indicator1 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                    <button class="indicator1 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                </div>
+            </div>
+            
+            <!-- Grid Gallery -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Artwork 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg transform transition duration-500 hover:scale-105 opacity-0 translate-y-4 animate-fade-in" data-delay="100">
+                    <div class="h-64 overflow-hidden">
+                        <img src="images/IMG-20251005-WA0089.jpg" alt="Animal Portrait" class="w-full h-full object-cover transition duration-700 hover:scale-110" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Divine Feminine Essence</h3>
+                        <p class="text-gray-600 mb-4">Charcoal on paper</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-primary">2023</span>
+                            <button class="view-btn text-primary hover:text-secondary" data-image="images/IMG-20251005-WA0089.jpg" data-title="Divine Feminine Sketch" data-description="Charcoal representation of the divine feminine essence" data-medium="Charcoal on Paper" data-year="2023">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Artwork 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg transform transition duration-500 hover:scale-105 opacity-0 translate-y-4 animate-fade-in" data-delay="200">
+                    <div class="h-64 overflow-hidden">
+                        <img src="images/IMG-20251005-WA0090.jpg" alt="Street Sketch" class="w-full h-full object-cover transition duration-700 hover:scale-110" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Urban Sacred Study</h3>
+                        <p class="text-gray-600 mb-4">Urban life study</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-primary">2022</span>
+                            <button class="view-btn text-primary hover:text-secondary" data-image="images/IMG-20251005-WA0090.jpg" data-title="Urban Deity Study" data-description="Study of sacred presence in urban environments" data-medium="Pencil" data-year="2022">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Artwork 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg transform transition duration-500 hover:scale-105 opacity-0 translate-y-4 animate-fade-in" data-delay="300">
+                    <div class="h-64 overflow-hidden">
+                        <img src="images/IMG-20251005-WA0091.jpg" alt="Abstract Composition" class="w-full h-full object-cover transition duration-700 hover:scale-110" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Cosmic Spiritual Energy</h3>
+                        <p class="text-gray-600 mb-4">Mixed media exploration</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-primary">2023</span>
+                            <button class="view-btn text-primary hover:text-secondary" data-image="images/IMG-20251005-WA0091.jpg" data-title="Abstract Cosmic Energy" data-description="Mixed media exploration of universal spiritual forces" data-medium="Mixed Media" data-year="2023">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Artwork 4 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg transform transition duration-500 hover:scale-105 opacity-0 translate-y-4 animate-fade-in" data-delay="400">
+                    <div class="h-64 overflow-hidden">
+                        <img src="images/WhatsApp Image 2025-10-05 at 23.02.04_2b30b84e.jpg" alt="Nature Study" class="w-full h-full object-cover transition duration-700 hover:scale-110" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Nature's Divine Geometry</h3>
+                        <p class="text-gray-600 mb-4">Pencil and ink</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-primary">2022</span>
+                            <button class="view-btn text-primary hover:text-secondary" data-image="images/WhatsApp Image 2025-10-05 at 23.02.04_2b30b84e.jpg" data-title="Nature's Sacred Geometry" data-description="Study of divine geometry in natural forms" data-medium="Pencil and Ink" data-year="2022">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Artwork 5 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg transform transition duration-500 hover:scale-105 opacity-0 translate-y-4 animate-fade-in" data-delay="500">
+                    <div class="h-64 overflow-hidden">
+                        <img src="images/IMG-20251005-WA0061.jpg" alt="Character Sketch" class="w-full h-full object-cover transition duration-700 hover:scale-110" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Mystic Being Composition</h3>
+                        <p class="text-gray-600 mb-4">Graphite study</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-primary">2023</span>
+                            <button class="view-btn text-primary hover:text-secondary" data-image="images/IMG-20251005-WA0061.jpg" data-title="Mystic Figure Composition" data-description="Graphite study of mystical beings in spiritual poses" data-medium="Graphite" data-year="2023">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Artwork 6 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg transform transition duration-500 hover:scale-105 opacity-0 translate-y-4 animate-fade-in" data-delay="600">
+                    <div class="h-64 overflow-hidden">
+                        <img src="images/IMG-20251005-WA0062.jpg" alt="Architectural Detail" class="w-full h-full object-cover transition duration-700 hover:scale-110" loading="lazy">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Sacred Structure Detail</h3>
+                        <p class="text-gray-600 mb-4">Pen and ink</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-primary">2021</span>
+                            <button class="view-btn text-primary hover:text-secondary" data-image="images/IMG-20251005-WA0062.jpg" data-title="Sacred Architecture Detail" data-description="Pen and ink details of divine architectural elements" data-medium="Pen and Ink" data-year="2021">
+                                <i class="fas fa-expand"></i> View
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button id="loadMoreBtn" class="border-2 border-primary text-primary hover:bg-gradient-to-r hover:from-primary hover:to-secondary hover:text-light font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-lg">
+                    Load More Artwork
+                </button>
+            </div>
+            
+            <!-- Abstract Concepts Section -->
+            <div class="mt-16">
+                <h2 class="text-3xl font-bold text-center mb-12 text-dark">Abstract Concepts</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Abstract Artwork 1 -->
+                    <div class="bg-white rounded-lg overflow-hidden shadow-lg transform transition duration-500 hover:scale-105">
+                        <div class="h-64 overflow-hidden">
+                            <img src="images/IMG-20251005-WA0061.jpg" alt="Abstract Composition" class="w-full h-full object-cover transition duration-700 hover:scale-110" loading="lazy">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Ethereal Energy Study</h3>
+                            <p class="text-gray-600 mb-4">Abstract exploration of spiritual energy</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-primary">2023</span>
+                                <button class="view-btn text-primary hover:text-secondary" data-image="images/IMG-20251005-WA0061.jpg" data-title="Ethereal Energy Study" data-description="Abstract composition exploring the flow of ethereal energy through geometric forms" data-medium="Mixed Media" data-year="2023">
+                                    <i class="fas fa-expand"></i> View
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Abstract Artwork 2 -->
+                    <div class="bg-white rounded-lg overflow-hidden shadow-lg transform transition duration-500 hover:scale-105">
+                        <div class="h-64 overflow-hidden">
+                            <img src="images/IMG-20251005-WA0062.jpg" alt="Geometric Abstraction" class="w-full h-full object-cover transition duration-700 hover:scale-110" loading="lazy">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Sacred Geometry Series</h3>
+                            <p class="text-gray-600 mb-4">Geometric patterns of divine proportion</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-primary">2022</span>
+                                <button class="view-btn text-primary hover:text-secondary" data-image="images/IMG-20251005-WA0062.jpg" data-title="Sacred Geometry Series" data-description="Study of sacred geometry through complex geometric patterns and divine proportions" data-medium="Ink and Graphite" data-year="2022">
+                                    <i class="fas fa-expand"></i> View
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Abstract Artwork 3 -->
+                    <div class="bg-white rounded-lg overflow-hidden shadow-lg transform transition duration-500 hover:scale-105">
+                        <div class="h-64 overflow-hidden">
+                            <img src="images/IMG-20251005-WA0077.jpg" alt="Color Field Study" class="w-full h-full object-cover transition duration-700 hover:scale-110" loading="lazy">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Chromatic Harmony</h3>
+                            <p class="text-gray-600 mb-4">Color field exploration of emotional tones</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm text-primary">2023</span>
+                                <button class="view-btn text-primary hover:text-secondary" data-image="images/IMG-20251005-WA0077.jpg" data-title="Chromatic Harmony" data-description="Color field study exploring emotional tones through chromatic harmony and contrast" data-medium="Watercolor" data-year="2023">
+                                    <i class="fas fa-expand"></i> View
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Second Carousel - Moved above About Section -->
+    <section class="py-8 px-4 sm:px-6 bg-light">
+        <div class="container mx-auto">
+            <div class="relative max-w-4xl mx-auto">
+                <h3 class="text-2xl font-bold mb-4 text-dark text-center">Landscape Collection</h3>
+                <div class="overflow-hidden rounded-xl shadow-xl">
+                    <div id="artworkCarousel2" class="flex transition-transform duration-500 ease-in-out">
+                        <!-- Carousel Item 1 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0083.jpg" alt="Seascape" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Sacred Oceanic Seascape</h3>
+                                    <p class="text-lg">Charcoal and pastel • 2021</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0083.jpg" data-title="Sacred Oceanic Seascape" data-description="Charcoal and pastel seascape depicting sacred oceanic themes with dynamic wave patterns" data-medium="Charcoal and Pastel" data-year="2021">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Carousel Item 2 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0084.jpg" alt="Mountain View" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Divine Realm View</h3>
+                                    <p class="text-lg">Graphite sketch • 2022</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0084.jpg" data-title="Divine Realm View" data-description="Graphite sketch of divine realms in sacred landscape" data-medium="Graphite" data-year="2022">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Carousel Item 3 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0085.jpg" alt="Forest Path" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Sacred Forest Path</h3>
+                                    <p class="text-lg">Ink and watercolor • 2023</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0085.jpg" data-title="Sacred Forest Path" data-description="Ink and watercolor study of sacred forest path" data-medium="Ink and Watercolor" data-year="2023">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Carousel Item 4 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0086.jpg" alt="City Skyline" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Sacred City Skyline</h3>
+                                    <p class="text-lg">Pencil and marker • 2022</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0086.jpg" data-title="Sacred City Skyline" data-description="Pencil and marker city skyline with sacred presence at dusk" data-medium="Pencil and Marker" data-year="2022">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Carousel Item 5 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0087.jpg" alt="Desert Landscape" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Sacred Desert Landscape</h3>
+                                    <p class="text-lg">Charcoal study • 2023</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0087.jpg" data-title="Sacred Desert Landscape" data-description="Charcoal study of sacred desert themes in divine landscape" data-medium="Charcoal" data-year="2023">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Carousel Item 6 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="h-96 md:h-[500px] relative">
+                                <img src="images/IMG-20251005-WA0088.jpg" alt="Riverside Scene" class="w-full h-full object-cover">
+                                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6 text-light">
+                                    <h3 class="text-2xl font-bold">Sacred Riverside Scene</h3>
+                                    <p class="text-lg">Graphite and ink • 2021</p>
+                                    <button class="view-btn mt-2 border border-light text-light hover:bg-light hover:text-dark font-bold py-1 px-3 rounded transition duration-300 text-sm" data-image="images/IMG-20251005-WA0088.jpg" data-title="Sacred Riverside Scene" data-description="Graphite and ink riverside scene with sacred presence" data-medium="Graphite and Ink" data-year="2021">
+                                        <i class="fas fa-expand mr-1"></i> View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Carousel Navigation -->
+                <button id="prevBtn2" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-dark bg-opacity-50 text-light p-3 rounded-full hover:bg-opacity-75 transition">
+                    <i class="fas fa-chevron-left text-xl"></i>
+                </button>
+                <button id="nextBtn2" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-dark bg-opacity-50 text-light p-3 rounded-full hover:bg-opacity-75 transition">
+                    <i class="fas fa-chevron-right text-xl"></i>
+                </button>
+                
+                <!-- Carousel Indicators -->
+                <div class="flex justify-center mt-6 space-x-2">
+                    <button class="indicator2 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                    <button class="indicator2 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                    <button class="indicator2 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                    <button class="indicator2 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                    <button class="indicator2 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                    <button class="indicator2 w-3 h-3 rounded-full bg-accent bg-opacity-50"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-4 sm:px-6">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+                    <div class="rounded-full w-48 h-48 overflow-hidden border-4 border-accent shadow-xl transform transition duration-500 hover:scale-105">
+                        <img src="images/image.png" alt="Nitya Gupta" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="md:w-2/3 md:pl-12">
+                    <h2 class="text-3xl font-bold mb-2 text-light">The_Art_Gallery</h2>
+                    <p class="text-accent mb-6 text-xl">by Nitya Gupta</p>
+                    <p class="text-lg mb-4 text-light">I'm Nitya Gupta, a professional sketch artist with a passion for capturing the essence of subjects through careful observation and skilled technique.</p>
+                    <p class="text-lg mb-4 text-light">My work focuses on portrait and landscape sketches that evoke emotion and tell stories. I specialize in creating detailed, expressive artwork using various mediums including graphite, charcoal, and ink.</p>
+                    <div class="mt-6">
+                        <h3 class="text-xl font-bold mb-3 text-light">Artistic Specialties</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gradient-to-r from-primary to-secondary text-light py-1 px-3 rounded-full text-sm transform transition duration-300 hover:scale-105">Portrait Sketching</span>
+                            <span class="bg-gradient-to-r from-secondary to-accent text-dark py-1 px-3 rounded-full text-sm transform transition duration-300 hover:scale-105">Landscape Drawing</span>
+                            <span class="bg-gradient-to-r from-accent to-light text-dark py-1 px-3 rounded-full text-sm transform transition duration-300 hover:scale-105">Charcoal Portraits</span>
+                            <span class="bg-gradient-to-r from-primary to-secondary text-light py-1 px-3 rounded-full text-sm transform transition duration-300 hover:scale-105">Graphite Illustrations</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 px-4 sm:px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark">Get In Touch</h2>
+            
+            <div class="max-w-2xl mx-auto bg-white rounded-lg shadow-lg p-8">
+                <div class="grid grid-cols-1 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-dark">Connect With Me</h3>
+                        <p class="mb-6 text-gray-600">For commissions, inquiries, or just to say hello, please reach out through my Instagram account. I regularly post my latest work and respond to messages promptly.</p>
+                        
+                        <div class="flex flex-col sm:flex-row items-center gap-6">
+                            <a href="https://www.instagram.com/the_art_gallery64/" target="_blank" class="bg-primary hover:bg-secondary text-light font-bold py-3 px-6 rounded-lg transition duration-300 flex items-center">
+                                <i class="fab fa-instagram text-2xl mr-3"></i>
+                                <div class="text-left">
+                                    <div class="font-normal text-sm">Follow on</div>
+                                    <div class="font-bold">Instagram</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="border-t border-gray-200 pt-6">
+                        <h3 class="text-xl font-bold mb-4 text-dark">Send a Direct Message</h3>
+                        <p class="mb-4 text-gray-600">The best way to reach me is through Instagram. Feel free to send me a direct message!</p>
+                        <a href="https://www.instagram.com/the_art_gallery64/" target="_blank" class="inline-block bg-primary hover:bg-secondary text-light font-bold py-3 px-6 rounded-lg transition duration-300">
+                            Message on Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-8 px-4 sm:px-6">
+        <div class="container mx-auto text-center">
+            <div class="flex justify-center mb-4">
+                <i class="fas fa-pencil-alt text-accent text-2xl mr-2"></i>
+                <div class="text-left">
+                    <h2 class="text-xl font-bold">The_Art_Gallery</h2>
+                    <p class="text-accent text-sm">by Nitya Gupta</p>
+                </div>
+            </div>
+            <p class="text-gray-400 mb-4">© 2023 Sketch Artist Portfolio. All artwork is original.</p>
+            <div class="flex justify-center">
+                <a href="https://www.instagram.com/the_art_gallery64/" target="_blank" class="text-gray-400 hover:text-light transition">
+                    <i class="fab fa-instagram text-2xl"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
